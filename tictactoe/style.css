@@ -21,3 +21,70 @@ body {
     border: 1px solid #d2cfc7;
     border-radius: 6px;
 }
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dedbd3;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #686762;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: -1px;
+}
+
+.restart {
+    padding: 10px 12px;
+    background: #fffefa;
+    color: #292b2e;
+    border: 1px solid #a7a49d;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 13px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.restart:hover {
+    background: #eeece6;
+}
+
+.restart span {
+    margin-left: 4px;
+    font-size: 17px;
+}
+
+.play-area {
+    margin-top: 24px;
+}
+
+.message {
+    min-height: 22px;
+    margin-bottom: 18px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.message strong, .message.is-over {
+    font-weight: bold;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    background: #77766f;
+    margin: 0 auto;
+    max-width: 330px;
+}
