@@ -16,3 +16,17 @@ function showTurn() {
     messageElement.classList.remove('is-over');
     messageElement.innerHTML = `Na tahu je <strong>${currentPlayer}</strong>`;
 }
+
+function startNewGame() {
+    fields = Array(9).fill('');
+    currentPlayer = 'X';
+    gameOver = false;
+    boardElement.innerHTML = '';
+
+
+
+function getWinningLine() {
+    return winningLines.find(([a, b, c]) =>
+        fields[a] && fields[a] === fields[b] && fields[a] === fields[c]
+    );
+}
