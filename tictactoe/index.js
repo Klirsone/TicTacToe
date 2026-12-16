@@ -23,7 +23,17 @@ function startNewGame() {
     gameOver = false;
     boardElement.innerHTML = '';
 
+    fields.forEach((_, index) => {
+        const cell = document.createElement('button');
+        cell.className = 'cell';
+        cell.type = 'button';
+        cell.dataset.index = index;
+        cell.setAttribute('aria-label', `Políčko ${index + 1}, prázdné`);
+        boardElement.append(cell);
+    });
 
+    showTurn();
+}
 
 function getWinningLine() {
     return winningLines.find(([a, b, c]) =>
