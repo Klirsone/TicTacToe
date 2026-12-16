@@ -15,6 +15,15 @@
         </div>
         <button class="restart" id="restart" type="button">Nová hra <span aria-hidden="true">↻</span></button>
     </header>
+
+
+    <section class="play-area" aria-label="Herní pole">
+        <div class="message" id="message" aria-live="polite">Na tahu je <strong>X</strong></div>
+        <div class="board" id="board" role="group" aria-label="Piškvorková mřížka"></div>
+        <p class="hint">Tři stejné symboly v řadě rozhodnou.</p>
+    </section>
+
+    <footer><span class="mark-x">X</span> hraje proti <span class="mark-o">O</span><span class="footer-note">Bez počítače, jen spolu.</span></footer>
 </main>
 <script src="index.js"></script>
 </body>
