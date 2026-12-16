@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px 16px;
+    background: #eae8e2;
+    color: #292b2e;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.game {
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+    background: #fffefa;
+    border: 1px solid #d2cfc7;
+    border-radius: 6px;
+}
