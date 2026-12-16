@@ -1,0 +1,18 @@
+const boardElement = document.querySelector('#board');
+const messageElement = document.querySelector('#message');
+const restartButton = document.querySelector('#restart');
+
+const winningLines = [
+    [0, 1, 2], [3, 4, 5], [6, 7, 8],
+    [0, 3, 6], [1, 4, 7], [2, 5, 8],
+    [0, 4, 8], [2, 4, 6]
+];
+
+let fields = Array(9).fill('');
+let currentPlayer = 'X';
+let gameOver = false;
+
+function showTurn() {
+    messageElement.classList.remove('is-over');
+    messageElement.innerHTML = `Na tahu je <strong>${currentPlayer}</strong>`;
+}
